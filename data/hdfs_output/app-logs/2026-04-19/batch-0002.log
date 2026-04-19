@@ -1,0 +1,10 @@
+2026-04-19T08:43:48 [INFO] SESSION_START | zone=Brooklyn | driver_id=DRV9280 | fare=$55.78
+2026-04-19T08:43:49 [INFO] APP_ERROR | zone=Manhattan | driver_id=DRV7839 | fare=$42.16
+2026-04-19T08:43:49 [INFO] TRIP_COMPLETED | zone=Bronx | driver_id=DRV2186 | fare=$58.63
+2026-04-19T08:43:50 [INFO] SESSION_START | zone=Bronx | driver_id=DRV4564 | fare=$8.14
+2026-04-19T08:43:50 [INFO] TRIP_COMPLETED | zone=Staten Island | driver_id=DRV6696 | fare=$76.32
+2026-04-19T08:43:51 [INFO] GPS_UPDATE | zone=Bronx | driver_id=DRV4530 | fare=$23.0
+2026-04-19T08:43:51 [ERROR] TRIP_STARTED | zone=Staten Island | driver_id=DRV6325 | fare=$79.12
+2026-04-19T08:43:52 [INFO] DRIVER_ASSIGNED | zone=Queens | driver_id=DRV9740 | fare=$62.77
+2026-04-19T08:43:52 [INFO] TRIP_COMPLETED | zone=Bronx | driver_id=DRV2275 | fare=$69.81
+2026-04-19T08:43:53 [ERROR] TRIP_STARTED | zone=Brooklyn | driver_id=DRV1159 | fare=$60.58
